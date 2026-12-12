@@ -697,6 +697,7 @@ article.stat { cursor: default; }
 .pay-sum { margin: 12px 14px; background: #fffbeb; border-radius: 14px; padding: 12px; text-align: center; color: #334155; font-size: 13px; }
 .pay-sum b { display: block; margin: 4px 0; color: #d97706; font-size: 22px; }
 .pay-sum strong { color: #0f172a; }
+.pay-note { margin: 2px 0 0; color: #0f172a; font-size: 15px; font-weight: 700; }
 .pay-foot { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 0; padding: 0 14px 16px; color: #067a38; font-size: 12px; font-weight: 700; }
 @media (min-width: 900px) {
   body { background: #d5dee6; }
