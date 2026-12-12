@@ -701,7 +701,7 @@ function openAppPay(planId) {
     <div class="pay-picks">${APP_PLANS.map((plan) => `<button type="button" class="pick${plan.id === current.id ? ' on' : ''}" data-pay="${plan.id}"><em>${icon(plan.mark, 'fill')} ${plan.badge}</em><b>${plan.title}</b><strong>${money(plan.price)}</strong><small>${plan.detail}</small></button>`).join('')}</div>
     <div class="qr-box" id="pay-qr-box">${ready ? `<img id="pay-qr" alt="QR thanh toán" src="">` : '<p class="muted">Chưa cấu hình tài khoản nhận tiền trong trang quản trị.</p>'}</div>
     ${window.APP_CONFIG.APP_DOWNLOAD_URL ? `<button class="apk" type="button" id="apk">${icon('device-mobile', 'fill')} Android APK</button>` : ''}
-    <div class="pay-sum"><span id="pay-caption"></span><b id="pay-amount"></b></div>
+    <div class="pay-sum"><span id="pay-caption"></span><b id="pay-amount"></b><p class="pay-note">Nội dung: <strong>PHI TAI APP</strong></p></div>
     <div class="plan-actions"><button class="primary" type="button" id="paid">Tôi đã chuyển khoản</button></div>
     <p class="pay-foot">${icon('shield-check', 'fill')} Không dùng app vẫn rút được tiền ký quỹ</p>`);
   modal.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', () => modal.remove()));
